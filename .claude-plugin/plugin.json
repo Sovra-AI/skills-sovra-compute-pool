@@ -1,0 +1,4 @@
+{
+  "name": "skills-sovra-compute-pool",
+  "description": "Pool the computers you already have \u2014 their processors, memory and graphics cards \u2014 and run big jobs, such as training AI models, across all of them at once."
+}
